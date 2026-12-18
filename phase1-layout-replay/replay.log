@@ -1,0 +1,5 @@
+native 24 calls; max reply 77322 bytes
+wasm 24 calls; max reply 77322 bytes
+native-repeat 24 calls; max reply 77322 bytes
+wasm-repeat 24 calls; max reply 77322 bytes
+No WASM imports. All calls byte-identical across four passes.

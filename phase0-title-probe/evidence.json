@@ -1,0 +1,372 @@
+{
+  "packages": {
+    "native-base.pptx": {
+      "sha256": "927806b3950365aa9ada3ebcba06c7f87a261b772299874942169517fea4f9b6",
+      "ids": {
+        "review/title": "2",
+        "review/revenue": "3",
+        "review/pipeline": "4"
+      },
+      "rects": {
+        "review/title": [
+          762000,
+          1143000,
+          10668000,
+          812800
+        ],
+        "review/revenue": [
+          762000,
+          3289300,
+          5029200,
+          673100
+        ],
+        "review/pipeline": [
+          6400800,
+          3289300,
+          5029200,
+          673100
+        ]
+      },
+      "relationships": 7,
+      "parts": {
+        "[Content_Types].xml": "1d988bb9dacf0859d9650a1472a00e403bf0ca0c1638351feea4c318a5b73608",
+        "_rels/.rels": "2754d98129bad6b2330140680e9d0a064180a224d2df6252e4ef8df3800ee50a",
+        "ppt/_rels/presentation.xml.rels": "cfbb0502baca1e310a83a54279ee5bcc19b1922c7cefb42e0dc9d355c7bc9d1a",
+        "ppt/slideLayouts/_rels/slideLayout1.xml.rels": "e61708b8968edd9f132d568c7c9dc5a3f96c5e26ab80f15266cd5f9774fb5004",
+        "ppt/slideMasters/_rels/slideMaster1.xml.rels": "782d341b03dd19234d8e0f54e9614d859525eb4c995c442afb902bbbf8bd0557",
+        "ppt/slides/_rels/slide1.xml.rels": "b7943affba9546aafcc1d53c78e7885dbe3441691d4163671acb1c0ebc0a08cd",
+        "ppt/presentation.xml": "f95be9b9dcf3ccf402413be84c67e5644f2f608a2646f972bc8be881e229441b",
+        "ppt/slideLayouts/slideLayout1.xml": "ddde20e3a0e998307e7e7ae889418eae0c9a95e8dc4a5d2d7ae3513f694bf301",
+        "ppt/slideMasters/slideMaster1.xml": "75883293bdcfa68479b72285df8417f0656602f32ed87dacf671eecca8085ee1",
+        "ppt/slides/slide1.xml": "ca188826a4a34c37594ff6d99224dad4f5ea57839493c670990c020f3ff4b786",
+        "ppt/theme/theme1.xml": "10c2194863d7f1a4825311b3f0911c261b26777a93f96a9925b430234dec1970"
+      }
+    },
+    "native-edited.pptx": {
+      "sha256": "edde3186f8c79c5a1ec12769aa91497b74332df99ff56be9acd37e57a8d983a6",
+      "ids": {
+        "review/title": "2",
+        "review/revenue": "3",
+        "review/pipeline": "4"
+      },
+      "rects": {
+        "review/title": [
+          762000,
+          1143000,
+          10668000,
+          812800
+        ],
+        "review/revenue": [
+          762000,
+          3289300,
+          5029200,
+          673100
+        ],
+        "review/pipeline": [
+          6400800,
+          3289300,
+          5029200,
+          673100
+        ]
+      },
+      "relationships": 7,
+      "parts": {
+        "[Content_Types].xml": "1d988bb9dacf0859d9650a1472a00e403bf0ca0c1638351feea4c318a5b73608",
+        "_rels/.rels": "2754d98129bad6b2330140680e9d0a064180a224d2df6252e4ef8df3800ee50a",
+        "ppt/_rels/presentation.xml.rels": "cfbb0502baca1e310a83a54279ee5bcc19b1922c7cefb42e0dc9d355c7bc9d1a",
+        "ppt/slideLayouts/_rels/slideLayout1.xml.rels": "e61708b8968edd9f132d568c7c9dc5a3f96c5e26ab80f15266cd5f9774fb5004",
+        "ppt/slideMasters/_rels/slideMaster1.xml.rels": "782d341b03dd19234d8e0f54e9614d859525eb4c995c442afb902bbbf8bd0557",
+        "ppt/slides/_rels/slide1.xml.rels": "b7943affba9546aafcc1d53c78e7885dbe3441691d4163671acb1c0ebc0a08cd",
+        "ppt/presentation.xml": "f95be9b9dcf3ccf402413be84c67e5644f2f608a2646f972bc8be881e229441b",
+        "ppt/slideLayouts/slideLayout1.xml": "ddde20e3a0e998307e7e7ae889418eae0c9a95e8dc4a5d2d7ae3513f694bf301",
+        "ppt/slideMasters/slideMaster1.xml": "75883293bdcfa68479b72285df8417f0656602f32ed87dacf671eecca8085ee1",
+        "ppt/slides/slide1.xml": "1347bf51033ac0ea402c4ba38bca1e6683dcabb994b8aafcebba11d3b0ab0c33",
+        "ppt/theme/theme1.xml": "10c2194863d7f1a4825311b3f0911c261b26777a93f96a9925b430234dec1970"
+      }
+    },
+    "wasm-base.pptx": {
+      "sha256": "927806b3950365aa9ada3ebcba06c7f87a261b772299874942169517fea4f9b6",
+      "ids": {
+        "review/title": "2",
+        "review/revenue": "3",
+        "review/pipeline": "4"
+      },
+      "rects": {
+        "review/title": [
+          762000,
+          1143000,
+          10668000,
+          812800
+        ],
+        "review/revenue": [
+          762000,
+          3289300,
+          5029200,
+          673100
+        ],
+        "review/pipeline": [
+          6400800,
+          3289300,
+          5029200,
+          673100
+        ]
+      },
+      "relationships": 7,
+      "parts": {
+        "[Content_Types].xml": "1d988bb9dacf0859d9650a1472a00e403bf0ca0c1638351feea4c318a5b73608",
+        "_rels/.rels": "2754d98129bad6b2330140680e9d0a064180a224d2df6252e4ef8df3800ee50a",
+        "ppt/_rels/presentation.xml.rels": "cfbb0502baca1e310a83a54279ee5bcc19b1922c7cefb42e0dc9d355c7bc9d1a",
+        "ppt/slideLayouts/_rels/slideLayout1.xml.rels": "e61708b8968edd9f132d568c7c9dc5a3f96c5e26ab80f15266cd5f9774fb5004",
+        "ppt/slideMasters/_rels/slideMaster1.xml.rels": "782d341b03dd19234d8e0f54e9614d859525eb4c995c442afb902bbbf8bd0557",
+        "ppt/slides/_rels/slide1.xml.rels": "b7943affba9546aafcc1d53c78e7885dbe3441691d4163671acb1c0ebc0a08cd",
+        "ppt/presentation.xml": "f95be9b9dcf3ccf402413be84c67e5644f2f608a2646f972bc8be881e229441b",
+        "ppt/slideLayouts/slideLayout1.xml": "ddde20e3a0e998307e7e7ae889418eae0c9a95e8dc4a5d2d7ae3513f694bf301",
+        "ppt/slideMasters/slideMaster1.xml": "75883293bdcfa68479b72285df8417f0656602f32ed87dacf671eecca8085ee1",
+        "ppt/slides/slide1.xml": "ca188826a4a34c37594ff6d99224dad4f5ea57839493c670990c020f3ff4b786",
+        "ppt/theme/theme1.xml": "10c2194863d7f1a4825311b3f0911c261b26777a93f96a9925b430234dec1970"
+      }
+    },
+    "wasm-edited.pptx": {
+      "sha256": "edde3186f8c79c5a1ec12769aa91497b74332df99ff56be9acd37e57a8d983a6",
+      "ids": {
+        "review/title": "2",
+        "review/revenue": "3",
+        "review/pipeline": "4"
+      },
+      "rects": {
+        "review/title": [
+          762000,
+          1143000,
+          10668000,
+          812800
+        ],
+        "review/revenue": [
+          762000,
+          3289300,
+          5029200,
+          673100
+        ],
+        "review/pipeline": [
+          6400800,
+          3289300,
+          5029200,
+          673100
+        ]
+      },
+      "relationships": 7,
+      "parts": {
+        "[Content_Types].xml": "1d988bb9dacf0859d9650a1472a00e403bf0ca0c1638351feea4c318a5b73608",
+        "_rels/.rels": "2754d98129bad6b2330140680e9d0a064180a224d2df6252e4ef8df3800ee50a",
+        "ppt/_rels/presentation.xml.rels": "cfbb0502baca1e310a83a54279ee5bcc19b1922c7cefb42e0dc9d355c7bc9d1a",
+        "ppt/slideLayouts/_rels/slideLayout1.xml.rels": "e61708b8968edd9f132d568c7c9dc5a3f96c5e26ab80f15266cd5f9774fb5004",
+        "ppt/slideMasters/_rels/slideMaster1.xml.rels": "782d341b03dd19234d8e0f54e9614d859525eb4c995c442afb902bbbf8bd0557",
+        "ppt/slides/_rels/slide1.xml.rels": "b7943affba9546aafcc1d53c78e7885dbe3441691d4163671acb1c0ebc0a08cd",
+        "ppt/presentation.xml": "f95be9b9dcf3ccf402413be84c67e5644f2f608a2646f972bc8be881e229441b",
+        "ppt/slideLayouts/slideLayout1.xml": "ddde20e3a0e998307e7e7ae889418eae0c9a95e8dc4a5d2d7ae3513f694bf301",
+        "ppt/slideMasters/slideMaster1.xml": "75883293bdcfa68479b72285df8417f0656602f32ed87dacf671eecca8085ee1",
+        "ppt/slides/slide1.xml": "1347bf51033ac0ea402c4ba38bca1e6683dcabb994b8aafcebba11d3b0ab0c33",
+        "ppt/theme/theme1.xml": "10c2194863d7f1a4825311b3f0911c261b26777a93f96a9925b430234dec1970"
+      }
+    }
+  },
+  "proof": {
+    "base": {
+      "frames": [
+        {
+          "key": "review/title",
+          "measured": {
+            "advance": 4060999,
+            "glyphs": 19,
+            "ink": [
+              0,
+              -342900,
+              4050284,
+              97557
+            ],
+            "pt": 36,
+            "requiredHeight": 602978,
+            "requiredWidth": 4060999
+          },
+          "rect": [
+            762000,
+            1143000,
+            10668000,
+            812800
+          ]
+        },
+        {
+          "key": "review/revenue",
+          "measured": {
+            "advance": 2909045,
+            "glyphs": 17,
+            "ink": [
+              0,
+              -293787,
+              2896196,
+              36116
+            ],
+            "pt": 28,
+            "requiredHeight": 468983,
+            "requiredWidth": 2909045
+          },
+          "rect": [
+            762000,
+            3289300,
+            5029200,
+            673100
+          ]
+        },
+        {
+          "key": "review/pipeline",
+          "measured": {
+            "advance": 2892202,
+            "glyphs": 18,
+            "ink": [
+              0,
+              -293787,
+              2879353,
+              72232
+            ],
+            "pt": 28,
+            "requiredHeight": 468983,
+            "requiredWidth": 2892202
+          },
+          "rect": [
+            6400800,
+            3289300,
+            5029200,
+            673100
+          ]
+        }
+      ],
+      "ok": true,
+      "value": {
+        "changes": [],
+        "previous": [],
+        "state": {
+          "review/pipeline": "$28.7M in pipeline",
+          "review/revenue": "$12.4M in revenue",
+          "review/title": "Weekly sales review"
+        }
+      }
+    },
+    "good": {
+      "frames": [
+        {
+          "key": "review/title",
+          "measured": {
+            "advance": 6708428,
+            "glyphs": 32,
+            "ink": [
+              0,
+              -342900,
+              6677398,
+              97557
+            ],
+            "pt": 36,
+            "requiredHeight": 602978,
+            "requiredWidth": 6708428
+          },
+          "rect": [
+            762000,
+            1143000,
+            10668000,
+            812800
+          ]
+        },
+        {
+          "key": "review/revenue",
+          "measured": {
+            "advance": 2909045,
+            "glyphs": 17,
+            "ink": [
+              0,
+              -293787,
+              2896196,
+              36116
+            ],
+            "pt": 28,
+            "requiredHeight": 468983,
+            "requiredWidth": 2909045
+          },
+          "rect": [
+            762000,
+            3289300,
+            5029200,
+            673100
+          ]
+        },
+        {
+          "key": "review/pipeline",
+          "measured": {
+            "advance": 2892202,
+            "glyphs": 18,
+            "ink": [
+              0,
+              -293787,
+              2879353,
+              72232
+            ],
+            "pt": 28,
+            "requiredHeight": 468983,
+            "requiredWidth": 2892202
+          },
+          "rect": [
+            6400800,
+            3289300,
+            5029200,
+            673100
+          ]
+        }
+      ],
+      "ok": true,
+      "value": {
+        "changes": [
+          {
+            "key": "review/title",
+            "text": "Weekly sales review: West region"
+          }
+        ],
+        "previous": [
+          {
+            "key": "review/title",
+            "text": "Weekly sales review"
+          }
+        ],
+        "state": {
+          "review/pipeline": "$28.7M in pipeline",
+          "review/revenue": "$12.4M in revenue",
+          "review/title": "Weekly sales review: West region"
+        }
+      }
+    },
+    "bad": {
+      "code": "TextOverflow",
+      "details": {
+        "heightDeficitEmu": 0,
+        "key": "review/title",
+        "measured": {
+          "advance": 27107630,
+          "glyphs": 131,
+          "ink": [
+            0,
+            -347589,
+            27100932,
+            97557
+          ],
+          "pt": 36,
+          "requiredHeight": 602978,
+          "requiredWidth": 27107630
+        },
+        "widthDeficitEmu": 16642830
+      },
+      "message": "Shorten the single line",
+      "ok": false
+    }
+  },
+  "negativeControls": [
+    "flattened title",
+    "clipped title",
+    "broken layout link"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "before": {
+    "summary": [
+      {
+        "objects": 10,
+        "paragraphs": 10,
+        "lines": 14,
+        "bullets": 4,
+        "ids": {
+          "sales/title": "2",
+          "sales/summary": "3",
+          "revenue/label": "4",
+          "revenue/value": "5",
+          "revenue/won": "6",
+          "revenue/next": "7",
+          "pipeline/label": "8",
+          "pipeline/value": "9",
+          "pipeline/open": "10",
+          "pipeline/next": "11"
+        }
+      },
+      {
+        "objects": 9,
+        "paragraphs": 9,
+        "lines": 14,
+        "bullets": 4,
+        "ids": {
+          "launch/title": "2",
+          "pilot/heading": "3",
+          "pilot/summary": "4",
+          "pilot/first": "5",
+          "pilot/second": "6",
+          "national/heading": "7",
+          "national/summary": "8",
+          "national/first": "9",
+          "national/second": "10"
+        }
+      }
+    ],
+    "parts": {
+      "[Content_Types].xml": "9489b310f51da9f2a35b759382e40b322231cd605281385f900d4fd999e2e4ae",
+      "_rels/.rels": "2754d98129bad6b2330140680e9d0a064180a224d2df6252e4ef8df3800ee50a",
+      "ppt/_rels/presentation.xml.rels": "0232f898770efa64abca53344c9beb5aaf1f10fbd06d270951867662be5565ce",
+      "ppt/presentation.xml": "afabdc86007e9a665a00f5f9ca4f1786df37b1d79f4b598932314eba34f544ae",
+      "ppt/slideLayouts/_rels/slideLayout1.xml.rels": "e61708b8968edd9f132d568c7c9dc5a3f96c5e26ab80f15266cd5f9774fb5004",
+      "ppt/slideLayouts/slideLayout1.xml": "ddde20e3a0e998307e7e7ae889418eae0c9a95e8dc4a5d2d7ae3513f694bf301",
+      "ppt/slideMasters/_rels/slideMaster1.xml.rels": "782d341b03dd19234d8e0f54e9614d859525eb4c995c442afb902bbbf8bd0557",
+      "ppt/slideMasters/slideMaster1.xml": "75883293bdcfa68479b72285df8417f0656602f32ed87dacf671eecca8085ee1",
+      "ppt/slides/_rels/slide1.xml.rels": "562fb46c4cdee80120ded021cc49f857af91bd6f2ef24be0d17e651e38a1021f",
+      "ppt/slides/_rels/slide2.xml.rels": "562fb46c4cdee80120ded021cc49f857af91bd6f2ef24be0d17e651e38a1021f",
+      "ppt/theme/theme1.xml": "10c2194863d7f1a4825311b3f0911c261b26777a93f96a9925b430234dec1970",
+      "ppt/slides/slide1.xml": "509b67a844aceb9c2b3a3e905fce860ed8f69b585b8c313c749bd68fecc64599",
+      "ppt/slides/slide2.xml": "fe32c411f9a81275fb800737a15443114a5d417049d7d9227596eb0755a32c91"
+    }
+  },
+  "links": {
+    "": {
+      "rId1": "ppt/presentation.xml"
+    },
+    "ppt/presentation.xml": {
+      "rId1": "ppt/slideMasters/slideMaster1.xml",
+      "rId2": "ppt/slides/slide1.xml",
+      "rId3": "ppt/slides/slide2.xml"
+    },
+    "ppt/slideLayouts/slideLayout1.xml": {
+      "rId1": "ppt/slideMasters/slideMaster1.xml"
+    },
+    "ppt/slideMasters/slideMaster1.xml": {
+      "rId1": "ppt/slideLayouts/slideLayout1.xml",
+      "rId2": "ppt/theme/theme1.xml"
+    },
+    "ppt/slides/slide1.xml": {
+      "rId1": "ppt/slideLayouts/slideLayout1.xml"
+    },
+    "ppt/slides/slide2.xml": {
+      "rId1": "ppt/slideLayouts/slideLayout1.xml"
+    }
+  },
+  "edited": {
+    "summary": [
+      {
+        "objects": 10,
+        "paragraphs": 10,
+        "lines": 15,
+        "bullets": 4,
+        "ids": {
+          "sales/title": "2",
+          "sales/summary": "3",
+          "revenue/label": "4",
+          "revenue/value": "5",
+          "revenue/won": "6",
+          "revenue/next": "7",
+          "pipeline/label": "8",
+          "pipeline/value": "9",
+          "pipeline/open": "10",
+          "pipeline/next": "11"
+        }
+      },
+      {
+        "objects": 9,
+        "paragraphs": 9,
+        "lines": 16,
+        "bullets": 4,
+        "ids": {
+          "launch/title": "2",
+          "pilot/heading": "3",
+          "pilot/summary": "4",
+          "pilot/first": "5",
+          "pilot/second": "6",
+          "national/heading": "7",
+          "national/summary": "8",
+          "national/first": "9",
+          "national/second": "10"
+        }
+      }
+    ],
+    "parts": {
+      "[Content_Types].xml": "9489b310f51da9f2a35b759382e40b322231cd605281385f900d4fd999e2e4ae",
+      "_rels/.rels": "2754d98129bad6b2330140680e9d0a064180a224d2df6252e4ef8df3800ee50a",
+      "ppt/_rels/presentation.xml.rels": "0232f898770efa64abca53344c9beb5aaf1f10fbd06d270951867662be5565ce",
+      "ppt/presentation.xml": "afabdc86007e9a665a00f5f9ca4f1786df37b1d79f4b598932314eba34f544ae",
+      "ppt/slideLayouts/_rels/slideLayout1.xml.rels": "e61708b8968edd9f132d568c7c9dc5a3f96c5e26ab80f15266cd5f9774fb5004",
+      "ppt/slideLayouts/slideLayout1.xml": "ddde20e3a0e998307e7e7ae889418eae0c9a95e8dc4a5d2d7ae3513f694bf301",
+      "ppt/slideMasters/_rels/slideMaster1.xml.rels": "782d341b03dd19234d8e0f54e9614d859525eb4c995c442afb902bbbf8bd0557",
+      "ppt/slideMasters/slideMaster1.xml": "75883293bdcfa68479b72285df8417f0656602f32ed87dacf671eecca8085ee1",
+      "ppt/slides/_rels/slide1.xml.rels": "562fb46c4cdee80120ded021cc49f857af91bd6f2ef24be0d17e651e38a1021f",
+      "ppt/slides/_rels/slide2.xml.rels": "562fb46c4cdee80120ded021cc49f857af91bd6f2ef24be0d17e651e38a1021f",
+      "ppt/theme/theme1.xml": "10c2194863d7f1a4825311b3f0911c261b26777a93f96a9925b430234dec1970",
+      "ppt/slides/slide1.xml": "d413d3d0f5ca50fe0a85cb009b0e4b5ec7e0ce8d02b3dd35d300f86b0c75ce07",
+      "ppt/slides/slide2.xml": "4ab0142ea777f412d22bce7f76c0d3b5cd3677be05a83d05b098f4b5e569139d"
+    }
+  },
+  "resaved": {
+    "summary": [
+      {
+        "objects": 10,
+        "paragraphs": 10,
+        "lines": 15,
+        "bullets": 4,
+        "ids": {
+          "sales/title": "2",
+          "sales/summary": "3",
+          "revenue/label": "4",
+          "revenue/value": "5",
+          "revenue/won": "6",
+          "revenue/next": "7",
+          "pipeline/label": "8",
+          "pipeline/value": "9",
+          "pipeline/open": "10",
+          "pipeline/next": "11"
+        }
+      },
+      {
+        "objects": 9,
+        "paragraphs": 9,
+        "lines": 16,
+        "bullets": 4,
+        "ids": {
+          "launch/title": "2",
+          "pilot/heading": "3",
+          "pilot/summary": "4",
+          "pilot/first": "5",
+          "pilot/second": "6",
+          "national/heading": "7",
+          "national/summary": "8",
+          "national/first": "9",
+          "national/second": "10"
+        }
+      }
+    ],
+    "parts": {
+      "[Content_Types].xml": "9489b310f51da9f2a35b759382e40b322231cd605281385f900d4fd999e2e4ae",
+      "_rels/.rels": "2754d98129bad6b2330140680e9d0a064180a224d2df6252e4ef8df3800ee50a",
+      "ppt/_rels/presentation.xml.rels": "0232f898770efa64abca53344c9beb5aaf1f10fbd06d270951867662be5565ce",
+      "ppt/presentation.xml": "afabdc86007e9a665a00f5f9ca4f1786df37b1d79f4b598932314eba34f544ae",
+      "ppt/slideLayouts/_rels/slideLayout1.xml.rels": "e61708b8968edd9f132d568c7c9dc5a3f96c5e26ab80f15266cd5f9774fb5004",
+      "ppt/slideLayouts/slideLayout1.xml": "ddde20e3a0e998307e7e7ae889418eae0c9a95e8dc4a5d2d7ae3513f694bf301",
+      "ppt/slideMasters/_rels/slideMaster1.xml.rels": "782d341b03dd19234d8e0f54e9614d859525eb4c995c442afb902bbbf8bd0557",
+      "ppt/slideMasters/slideMaster1.xml": "75883293bdcfa68479b72285df8417f0656602f32ed87dacf671eecca8085ee1",
+      "ppt/slides/_rels/slide1.xml.rels": "562fb46c4cdee80120ded021cc49f857af91bd6f2ef24be0d17e651e38a1021f",
+      "ppt/slides/_rels/slide2.xml.rels": "562fb46c4cdee80120ded021cc49f857af91bd6f2ef24be0d17e651e38a1021f",
+      "ppt/theme/theme1.xml": "10c2194863d7f1a4825311b3f0911c261b26777a93f96a9925b430234dec1970",
+      "ppt/slides/slide1.xml": "898864a1adaa2cf822d5ba1cb1ca7e5d9845f5f04b6a9781d3c2210f90868c45",
+      "ppt/slides/slide2.xml": "4ab0142ea777f412d22bce7f76c0d3b5cd3677be05a83d05b098f4b5e569139d"
+    }
+  },
+  "change": {
+    "edit": [
+      "revenue/value",
+      "$13.1M"
+    ],
+    "unchangedParts": 12,
+    "canonicalXmlOnlyValueChanged": true
+  },
+  "detected": [
+    [
+      "flattened",
+      "clipped",
+      "overlap",
+      "word loss",
+      "break loss",
+      "broken relationship"
+    ],
+    [
+      "flattened",
+      "clipped",
+      "overlap",
+      "word loss",
+      "break loss",
+      "broken relationship"
+    ]
+  ]
+}

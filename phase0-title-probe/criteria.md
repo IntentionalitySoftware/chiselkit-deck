@@ -1,0 +1,7 @@
+# Phase 0: fixed one-slide weekly review
+
+Before implementation: 960 × 540 pt, title over two side-by-side KPIs. Roboto Regular at 36 pt (title), 28 pt (KPIs), fixed one-line slots. Use actual shaped advances and glyph bounds, not character counts. No wrapping, fallback, shrinking, rewriting or clipping. Normal and edited titles must fit at final EMU bounds; the supplied verbose title must refuse with the key and positive measured deficit; no replacement state. Compare native and WASM outcomes, including final placements, and package semantics. No UI, journal, general importer or PDF.
+
+Trial: create using rpptx (own blank seed if bundled template lacks provenance), open, edit just the named title, save, reopen. Independently inspect ZIP/XML for editable native text and exact strings, face, size, no autofit, IDs, geometry and bounds, separation, relationship targets, content types, and unchanged unrelated part bytes. Separate ZIP metadata from part comparisons; investigate differences rather than updating expectations. If it fails, compare the same edit in the smallest permitted BetterOffice path.
+
+Screen pinned source, enabled dependencies, assets and font before building. Record actual release build elapsed time, sizes, bytes copied and calls per operation, edit timing and process memory separately from WASM linear memory. Node is not a Cloudflare isolate or viewer test. No production adoption.

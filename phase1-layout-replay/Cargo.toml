@@ -1,0 +1,21 @@
+[package]
+name = "deck-fit"
+version = "0.0.0"
+edition = "2021"
+publish = false
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+taffy = { version = "=0.16.1", default-features = false, features = ["std", "flexbox", "taffy_tree"] }
+rustybuzz = "=0.20.1"
+ttf-parser = "=0.25.1"
+serde_json = "=1.0.157"
+sha2 = "=0.11.3"
+
+[profile.release]
+opt-level = "s"
+strip = true
+panic = "abort"

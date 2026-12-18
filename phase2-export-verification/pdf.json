@@ -1,0 +1,411 @@
+{
+  "before": {
+    "direct": {
+      "kpi": {
+        "lines": 14,
+        "ligatures": 3,
+        "glyphs": 344,
+        "starts": 18,
+        "dx": [
+          0.0,
+          0.0
+        ],
+        "dy": [
+          -1e-05,
+          6e-06
+        ],
+        "vsDirectX": [
+          0.0,
+          0.0
+        ],
+        "vsDirectY": [
+          0.0,
+          0.0
+        ],
+        "fontSizeDelta": [
+          0.0,
+          0.0
+        ],
+        "allGlyphMaxAbs": [
+          6.4e-05,
+          1e-05,
+          0.0,
+          0.0
+        ],
+        "minInkClearancePt": 4.072662,
+        "outsideGate": 0,
+        "page": [
+          960.0,
+          540.0
+        ],
+        "font": "/Roboto-Regular",
+        "readerInsertedBulletSpaces": 4,
+        "rgbSha256": "a665954d9d040d59c11f4b212f72243f8212ed454198c634150c1ede688df858"
+      },
+      "columns": {
+        "lines": 14,
+        "ligatures": 3,
+        "glyphs": 415,
+        "starts": 18,
+        "dx": [
+          0.0,
+          0.0
+        ],
+        "dy": [
+          -1e-05,
+          5e-06
+        ],
+        "vsDirectX": [
+          0.0,
+          0.0
+        ],
+        "vsDirectY": [
+          0.0,
+          0.0
+        ],
+        "fontSizeDelta": [
+          0.0,
+          0.0
+        ],
+        "allGlyphMaxAbs": [
+          0.000138,
+          1e-05,
+          0.0,
+          0.0
+        ],
+        "minInkClearancePt": 4.072662,
+        "outsideGate": 0,
+        "page": [
+          960.0,
+          540.0
+        ],
+        "font": "/Roboto-Regular",
+        "readerInsertedBulletSpaces": 4,
+        "rgbSha256": "be99fb0f40470094a70f528c23be33aef8d69646629490af1a74e4e76a5d0524"
+      }
+    },
+    "impress": {
+      "kpi": {
+        "lines": 14,
+        "ligatures": 3,
+        "glyphs": 344,
+        "starts": 18,
+        "dx": [
+          -0.041,
+          -0.015991
+        ],
+        "dy": [
+          1.062657,
+          3.105895
+        ],
+        "vsDirectX": [
+          -0.041,
+          -0.015991
+        ],
+        "vsDirectY": [
+          1.062653,
+          3.105896
+        ],
+        "fontSizeDelta": [
+          -0.002998,
+          0.013
+        ],
+        "allGlyphMaxAbs": [
+          0.381382,
+          3.105895,
+          0.381348,
+          3.105896
+        ],
+        "minInkClearancePt": 2.775009,
+        "outsideGate": 18,
+        "page": [
+          960.009448818898,
+          540.0
+        ],
+        "font": "/BAAAAA+Roboto-Regular",
+        "readerInsertedBulletSpaces": 4,
+        "rgbSha256": "a98b8727cae2a73988ac153a41e0194cceebc5ece290e4b2f604f6538bfd17b6",
+        "changedPixels": {
+          "total": 93122,
+          "bySlot": {
+            "sales/title": 11712,
+            "sales/summary": 11997,
+            "revenue/label": 3689,
+            "revenue/value": 5562,
+            "revenue/won": 15053,
+            "revenue/next": 10978,
+            "pipeline/label": 3923,
+            "pipeline/value": 6500,
+            "pipeline/open": 10461,
+            "pipeline/next": 13247
+          }
+        }
+      },
+      "columns": {
+        "lines": 14,
+        "ligatures": 3,
+        "glyphs": 415,
+        "starts": 18,
+        "dx": [
+          -0.041,
+          -0.015991
+        ],
+        "dy": [
+          1.052663,
+          2.27474
+        ],
+        "vsDirectX": [
+          -0.041,
+          -0.015991
+        ],
+        "vsDirectY": [
+          1.052673,
+          2.27475
+        ],
+        "fontSizeDelta": [
+          -0.007999,
+          0.009001
+        ],
+        "allGlyphMaxAbs": [
+          1.19781,
+          2.27474,
+          1.197937,
+          2.27475
+        ],
+        "minInkClearancePt": 2.74469,
+        "outsideGate": 18,
+        "page": [
+          960.009448818898,
+          540.0
+        ],
+        "font": "/BAAAAA+Roboto-Regular",
+        "readerInsertedBulletSpaces": 4,
+        "rgbSha256": "b4f96f9d0b9c43672dd74b88a78af091ad0aa05ee3f522c939476ade8787da62",
+        "changedPixels": {
+          "total": 106448,
+          "bySlot": {
+            "launch/title": 15453,
+            "pilot/heading": 4293,
+            "pilot/summary": 20281,
+            "pilot/first": 5807,
+            "pilot/second": 13347,
+            "national/heading": 4871,
+            "national/summary": 19749,
+            "national/first": 11621,
+            "national/second": 11026
+          }
+        }
+      }
+    },
+    "producer": "LibreOfficeDev 24.8.8.0.0 (x86) / LibreOffice Community"
+  },
+  "edited": {
+    "direct": {
+      "kpi": {
+        "lines": 15,
+        "ligatures": 3,
+        "glyphs": 486,
+        "starts": 19,
+        "dx": [
+          0.0,
+          0.0
+        ],
+        "dy": [
+          -1e-05,
+          6e-06
+        ],
+        "vsDirectX": [
+          0.0,
+          0.0
+        ],
+        "vsDirectY": [
+          0.0,
+          0.0
+        ],
+        "fontSizeDelta": [
+          0.0,
+          0.0
+        ],
+        "allGlyphMaxAbs": [
+          0.000269,
+          1e-05,
+          0.0,
+          0.0
+        ],
+        "minInkClearancePt": 4.072662,
+        "outsideGate": 0,
+        "page": [
+          960.0,
+          540.0
+        ],
+        "font": "/Roboto-Regular",
+        "readerInsertedBulletSpaces": 4,
+        "rgbSha256": "9c3a379473a2aea23589ca334e1b72d53dfc702b41ddc119e0bbb143d665c796"
+      },
+      "columns": {
+        "lines": 16,
+        "ligatures": 5,
+        "glyphs": 521,
+        "starts": 20,
+        "dx": [
+          0.0,
+          0.0
+        ],
+        "dy": [
+          -1e-05,
+          5e-06
+        ],
+        "vsDirectX": [
+          0.0,
+          0.0
+        ],
+        "vsDirectY": [
+          0.0,
+          0.0
+        ],
+        "fontSizeDelta": [
+          0.0,
+          0.0
+        ],
+        "allGlyphMaxAbs": [
+          0.000138,
+          1e-05,
+          0.0,
+          0.0
+        ],
+        "minInkClearancePt": 4.072662,
+        "outsideGate": 0,
+        "page": [
+          960.0,
+          540.0
+        ],
+        "font": "/Roboto-Regular",
+        "readerInsertedBulletSpaces": 4,
+        "rgbSha256": "25fb1ef5a2e761481eea19d70360b64e1905fa3ec5d585597f9faf301ba057da"
+      }
+    },
+    "impress": {
+      "kpi": {
+        "lines": 15,
+        "ligatures": 3,
+        "glyphs": 486,
+        "starts": 19,
+        "dx": [
+          -0.041,
+          -0.015991
+        ],
+        "dy": [
+          1.066655,
+          3.109892
+        ],
+        "vsDirectX": [
+          -0.041,
+          -0.015991
+        ],
+        "vsDirectY": [
+          1.06665,
+          3.109894
+        ],
+        "fontSizeDelta": [
+          -0.002998,
+          0.013
+        ],
+        "allGlyphMaxAbs": [
+          0.524008,
+          3.109892,
+          0.523987,
+          3.109894
+        ],
+        "minInkClearancePt": 2.746246,
+        "outsideGate": 19,
+        "page": [
+          960.009448818898,
+          540.0
+        ],
+        "font": "/BAAAAA+Roboto-Regular",
+        "readerInsertedBulletSpaces": 4,
+        "rgbSha256": "392d24964fb501ed9068c04e29ccff8a056e7354b96000fb740bfefb1b9a1380",
+        "changedPixels": {
+          "total": 135318,
+          "bySlot": {
+            "sales/title": 11712,
+            "sales/summary": 53934,
+            "revenue/label": 3689,
+            "revenue/value": 5821,
+            "revenue/won": 15053,
+            "revenue/next": 10978,
+            "pipeline/label": 3923,
+            "pipeline/value": 6500,
+            "pipeline/open": 10461,
+            "pipeline/next": 13247
+          }
+        }
+      },
+      "columns": {
+        "lines": 16,
+        "ligatures": 5,
+        "glyphs": 521,
+        "starts": 20,
+        "dx": [
+          -0.041,
+          -0.015991
+        ],
+        "dy": [
+          1.077657,
+          2.27474
+        ],
+        "vsDirectX": [
+          -0.041,
+          -0.015991
+        ],
+        "vsDirectY": [
+          1.077652,
+          2.27475
+        ],
+        "fontSizeDelta": [
+          -0.007999,
+          0.009001
+        ],
+        "allGlyphMaxAbs": [
+          1.19781,
+          2.27474,
+          1.197937,
+          2.27475
+        ],
+        "minInkClearancePt": 2.74469,
+        "outsideGate": 20,
+        "page": [
+          960.009448818898,
+          540.0
+        ],
+        "font": "/BAAAAA+Roboto-Regular",
+        "readerInsertedBulletSpaces": 4,
+        "rgbSha256": "603c8c121b23270fdeee2befd586304328890bedc2d4afd316df5ed9f00d3a91",
+        "changedPixels": {
+          "total": 129904,
+          "bySlot": {
+            "launch/title": 15453,
+            "pilot/heading": 4293,
+            "pilot/summary": 20281,
+            "pilot/first": 29263,
+            "pilot/second": 13347,
+            "national/heading": 4871,
+            "national/summary": 19749,
+            "national/first": 11621,
+            "national/second": 11026
+          }
+        }
+      }
+    },
+    "producer": "LibreOfficeDev 24.8.8.0.0 (x86) / LibreOffice Community"
+  },
+  "controls": [
+    "text or wrap mismatch",
+    "direct origin drift"
+  ],
+  "resaved": {
+    "changedPixelsInsideRevenueValue": 2076,
+    "otherPixelsChanged": 0
+  },
+  "viewerPositionGate": "FAIL"
+}

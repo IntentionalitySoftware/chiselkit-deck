@@ -1,0 +1,190 @@
+{
+  "node": "v24.24.0",
+  "compileMs": 3.3569589999999963,
+  "instanceMs": 0.17300000000000182,
+  "imports": [
+    {
+      "module": "__wbindgen_externref_xform__",
+      "name": "__wbindgen_externref_statics_end",
+      "kind": "function"
+    },
+    {
+      "module": "__wbindgen_placeholder__",
+      "name": "__wbindgen_object_drop_ref",
+      "kind": "function"
+    },
+    {
+      "module": "__wbindgen_placeholder__",
+      "name": "__wbg_getRandomValues_2dd18d196cda08aa",
+      "kind": "function"
+    },
+    {
+      "module": "__wbindgen_placeholder__",
+      "name": "__wbindgen_describe",
+      "kind": "function"
+    },
+    {
+      "module": "__wbindgen_externref_xform__",
+      "name": "__wbindgen_externref_table_grow",
+      "kind": "function"
+    },
+    {
+      "module": "__wbindgen_externref_xform__",
+      "name": "__wbindgen_externref_table_set_null",
+      "kind": "function"
+    }
+  ],
+  "sizes": {
+    "base": {
+      "calls": 1,
+      "jsonIn": 205,
+      "binaryIn": 0,
+      "out": 768
+    },
+    "good": {
+      "calls": 1,
+      "jsonIn": 269,
+      "binaryIn": 0,
+      "out": 896
+    },
+    "bad": {
+      "calls": 1,
+      "jsonIn": 368,
+      "binaryIn": 0,
+      "out": 286
+    },
+    "create": {
+      "calls": 1,
+      "jsonIn": 124,
+      "binaryIn": 0,
+      "out": 4346
+    },
+    "packageEdit": {
+      "calls": 1,
+      "jsonIn": 146,
+      "binaryIn": 4346,
+      "out": 4355
+    },
+    "reopen": {
+      "calls": 1,
+      "jsonIn": 2,
+      "binaryIn": 4355,
+      "out": 127
+    },
+    "refusePackage": {
+      "calls": 1,
+      "jsonIn": 245,
+      "binaryIn": 4346,
+      "out": 286
+    }
+  },
+  "semantic": {
+    "count": 500,
+    "medianMs": 0.10704100000000949,
+    "p95Ms": 0.14683300000000088,
+    "maxMs": 0.4888750000000073
+  },
+  "packageEdit": {
+    "count": 200,
+    "medianMs": 1.48358300000001,
+    "p95Ms": 1.7374169999999935,
+    "maxMs": 2.252874999999989
+  },
+  "start": {
+    "rss": 79216640,
+    "heapTotal": 11747328,
+    "heapUsed": 9685104,
+    "external": 9214464,
+    "arrayBuffers": 145975
+  },
+  "snapshots": [
+    {
+      "name": "instantiated",
+      "linear": 2424832,
+      "rss": 90537984,
+      "heapTotal": 14368768,
+      "heapUsed": 9675160,
+      "external": 15992163,
+      "arrayBuffers": 4498802
+    },
+    {
+      "name": "base",
+      "linear": 2490368,
+      "rss": 91619328,
+      "heapTotal": 14368768,
+      "heapUsed": 9720200,
+      "external": 16057699,
+      "arrayBuffers": 4498802
+    },
+    {
+      "name": "good",
+      "linear": 2490368,
+      "rss": 92307456,
+      "heapTotal": 14368768,
+      "heapUsed": 9736408,
+      "external": 16057699,
+      "arrayBuffers": 4498802
+    },
+    {
+      "name": "bad",
+      "linear": 2490368,
+      "rss": 92569600,
+      "heapTotal": 14368768,
+      "heapUsed": 9741624,
+      "external": 16057699,
+      "arrayBuffers": 4498802
+    },
+    {
+      "name": "create",
+      "linear": 3014656,
+      "rss": 99139584,
+      "heapTotal": 14368768,
+      "heapUsed": 9977456,
+      "external": 16613459,
+      "arrayBuffers": 4498802
+    },
+    {
+      "name": "packageEdit",
+      "linear": 3407872,
+      "rss": 101957632,
+      "heapTotal": 14368768,
+      "heapUsed": 10029000,
+      "external": 17006675,
+      "arrayBuffers": 4498802
+    },
+    {
+      "name": "reopen",
+      "linear": 3407872,
+      "rss": 102039552,
+      "heapTotal": 14368768,
+      "heapUsed": 10030904,
+      "external": 17006675,
+      "arrayBuffers": 4498802
+    },
+    {
+      "name": "refusePackage",
+      "linear": 3407872,
+      "rss": 103153664,
+      "heapTotal": 14368768,
+      "heapUsed": 10033744,
+      "external": 17006675,
+      "arrayBuffers": 4498802
+    }
+  ],
+  "peak": {
+    "linear": 3407872,
+    "rss": 112492544,
+    "heapTotal": 15155200,
+    "heapUsed": 11573064,
+    "external": 18251859,
+    "arrayBuffers": 5743986
+  },
+  "rssHighWaterKiB": 109920,
+  "wasm": {
+    "sha256": "0f805c98ba6e4d53c316b39253256f1bbfef60adec939631d52f0928a08c4f07",
+    "raw": 4352815,
+    "gzip9": 1504478,
+    "brotli6": 1212836
+  },
+  "brain": "jsonBackend success and refusal passed"
+}

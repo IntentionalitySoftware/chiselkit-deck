@@ -1,0 +1,162 @@
+{
+  "kpi": {
+    "before": {
+      "lines": 14,
+      "glyphs": 344,
+      "inkBoxes": 302,
+      "wrappedBullets": 4,
+      "heightEmu": 4349750
+    },
+    "after": {
+      "lines": 15,
+      "glyphs": 486,
+      "inkBoxes": 421,
+      "wrappedBullets": 4,
+      "heightEmu": 4686300
+    },
+    "changes": {
+      "direct": [
+        "revenue/value",
+        "sales/summary"
+      ],
+      "induced": [
+        "pipeline/label",
+        "pipeline/next",
+        "pipeline/open",
+        "pipeline/value",
+        "revenue/label",
+        "revenue/next",
+        "revenue/won"
+      ]
+    },
+    "stateDigests": [
+      "0fa8464034fd9e0c5a355583ecd6fa3e01cbfcfab5bec20604deb491beff450b",
+      "23e987cc767ec5db3cb4eae771974d77dc4e19ee60447b20c52d60e724259e27",
+      "0fa8464034fd9e0c5a355583ecd6fa3e01cbfcfab5bec20604deb491beff450b"
+    ],
+    "sceneDigests": [
+      "4341534c330ad2e5c07ed1e780d4d668e582d6862a95e698d7689c368d34db9c",
+      "c1fc41bf122a2f7d3b38c346ec415141d4e8e4306222a0663fe3b66dd02ec8ff",
+      "4341534c330ad2e5c07ed1e780d4d668e582d6862a95e698d7689c368d34db9c"
+    ],
+    "tx": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "lineCounts": [
+      1,
+      2
+    ],
+    "shiftEmu": {
+      "pipeline/label": 336550,
+      "pipeline/next": 336550,
+      "pipeline/open": 336550,
+      "pipeline/value": 336550,
+      "revenue/label": 336550,
+      "revenue/next": 336550,
+      "revenue/value": 336550,
+      "revenue/won": 336550
+    },
+    "over": {
+      "availableEmu": 5943600,
+      "axis": "height",
+      "key": "sales/summary",
+      "requiredEmu": 7378700,
+      "shortfallEmu": 1435100
+    },
+    "wide": {
+      "availableEmu": 4889500,
+      "axis": "width",
+      "key": "pipeline/next",
+      "requiredEmu": 8016069,
+      "shortfallEmu": 3126569
+    },
+    "detected": [
+      "clip last bullet",
+      "overlap",
+      "omit induced change",
+      "drop word",
+      "alter ink"
+    ]
+  },
+  "columns": {
+    "before": {
+      "lines": 14,
+      "glyphs": 415,
+      "inkBoxes": 359,
+      "wrappedBullets": 3,
+      "heightEmu": 3778250
+    },
+    "after": {
+      "lines": 16,
+      "glyphs": 521,
+      "inkBoxes": 448,
+      "wrappedBullets": 4,
+      "heightEmu": 4079875
+    },
+    "changes": {
+      "direct": [
+        "pilot/first"
+      ],
+      "induced": [
+        "pilot/second"
+      ]
+    },
+    "stateDigests": [
+      "b0c8d5f5a013bd85880fa9af28b8643b6200713d96d7ffbae7004fd8360bd0c1",
+      "8c843b6da88f3771bac93602734fac63a63c916cf02f8406ebee8c661c9cb848",
+      "b0c8d5f5a013bd85880fa9af28b8643b6200713d96d7ffbae7004fd8360bd0c1"
+    ],
+    "sceneDigests": [
+      "d4987af241c961effce5462dbf1ed4a3df787fd0286ec5d3950c358852303c5e",
+      "559f47bcb09da210a3db15ac333e492a6bd75e918b10aedf80c4db2e6bba488e",
+      "d4987af241c961effce5462dbf1ed4a3df787fd0286ec5d3950c358852303c5e"
+    ],
+    "tx": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "lineCounts": [
+      1,
+      3
+    ],
+    "shiftEmu": {
+      "pilot/second": 603250
+    },
+    "over": {
+      "availableEmu": 5943600,
+      "axis": "height",
+      "key": "pilot/first",
+      "requiredEmu": 7397750,
+      "shortfallEmu": 1454150
+    },
+    "wide": {
+      "availableEmu": 4889500,
+      "axis": "width",
+      "key": "pilot/first",
+      "requiredEmu": 7560209,
+      "shortfallEmu": 2670709
+    },
+    "detected": [
+      "clip last bullet",
+      "overlap",
+      "omit induced change",
+      "drop word",
+      "alter ink"
+    ]
+  },
+  "identicalResponsesPerPass": 24,
+  "traceSha256": "e8c215fefc0b566435d436edb70b5cbe05e5cc7d96214ba8a39912c12418ee2a"
+}

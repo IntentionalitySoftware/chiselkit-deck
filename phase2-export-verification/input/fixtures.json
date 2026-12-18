@@ -1,0 +1,57 @@
+{
+  "inputs": {"clockMs": 1797379200000, "seed": "deck-review-01", "timeZone": "America/Chicago"},
+  "cases": [
+    {
+      "state": {
+        "layout": "kpi",
+        "profile": "review-1",
+        "text": {
+          "sales/title": "December sales review",
+          "sales/summary": "West renewals put the quarter ahead of plan.",
+          "revenue/label": "Closed revenue",
+          "revenue/value": "$12.4M",
+          "revenue/won": "Two hospital groups renewed a year early and added support coverage.",
+          "revenue/next": "Confirm the final seat count with Finance before Friday.",
+          "pipeline/label": "Qualified pipeline",
+          "pipeline/value": "$28.7M",
+          "pipeline/open": "A regional bank moved its security review to January.",
+          "pipeline/next": "Schedule the technical review with the Denver team this week."
+        }
+      },
+      "fit": [
+        {"key":"revenue/value","text":"$12.9M"},
+        {"key":"sales/summary","text":"Two early renewals pushed the West above plan. The extra support revenue is booked, but the January pipeline still depends on the bank review. Keep that deal out of the December forecast."}
+      ],
+      "over": [
+        {"key":"revenue/value","text":"$13.1M"},
+        {"key":"sales/summary","text":"Two early renewals pushed the West above plan. The extra support revenue is booked, but the January pipeline still depends on the bank review. Keep that deal out of the December forecast. The health network also wants a separate training agreement for three locations. Its procurement team expects revised terms on Monday. Our customer success lead will confirm the number of sites before Finance issues a purchase order. The bank needs written approval from its risk committee before it can select an implementation date. We should assign an owner for the security questionnaire, schedule a second call with Legal, and send a revised quote that separates onboarding fees from recurring revenue. The discount expires at the end of the month and requires a new signature in January. We will revisit the forecast after the next regional pipeline call."}
+      ],
+      "wide": [{"key":"pipeline/next","text":"Renewals_West_Enterprise_Healthcare_Account_Reconciliation_December.xlsx"}]
+    },
+    {
+      "state": {
+        "layout": "columns",
+        "profile": "review-1",
+        "text": {
+          "launch/title": "Which markets should launch first?",
+          "pilot/heading": "Regional pilot",
+          "pilot/summary": "Open in Austin and learn from the first ten stores before adding a second city.",
+          "pilot/first": "Train the store leads in person.",
+          "pilot/second": "Review returns with store managers after the first weekend.",
+          "national/heading": "National rollout",
+          "national/summary": "Ship to all stores together and align shelf space with the spring promotion.",
+          "national/first": "Reserve freight capacity for the full network by Friday.",
+          "national/second": "Prepare a remote training session for each time zone."
+        }
+      },
+      "fit": [
+        {"key":"pilot/first","text":"Train each store lead in person, then pair them with a field specialist for the first two weekends so new staff can practice handling returns."}
+      ],
+      "over": [
+        {"key":"national/heading","text":"Full rollout"},
+        {"key":"pilot/first","text":"Train each store lead in person, then pair them with a field specialist for the first two weekends so new staff can practice handling returns. Have each lead prepare a shift schedule that covers the first delivery, opening day, and the Saturday rush. Send a short checklist to the regional director before the stores open. Record any missing signs or packaging, ask the warehouse to ship replacements, confirm the updated delivery window with the stock team, and flag every issue that may affect the promotion. Send a summary to the training team after the first week so they can update the playbook for the next market."}
+      ],
+      "wide": [{"key":"pilot/first","text":"See Spring_Rollout_StoreLead_Training_and_Returns_Playbook_Approved.docx"}]
+    }
+  ]
+}

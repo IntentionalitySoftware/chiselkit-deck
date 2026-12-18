@@ -1,0 +1,60 @@
+layout	version	key	row	x	baseline	pt	markerX	text
+kpi	base	sales/title	1	52.0	72.53125984251969	32		December sales review
+kpi	base	sales/summary	1	52.0	126.20708661417324	20		West renewals put the quarter ahead of plan.
+kpi	base	revenue/label	1	52.0	174.61133858267718	18		Closed revenue
+kpi	base	revenue/value	1	52.0	237.41409448818897	40		$12.4M
+kpi	base	revenue/won	1	76.0	283.36133858267715	18	52.0	Two hospital groups renewed a year early and
+kpi	base	revenue/won	2	76.0	307.11133858267715	18		added support coverage.
+kpi	base	revenue/next	1	76.0	346.86133858267715	18	52.0	Confirm the final seat count with Finance before
+kpi	base	revenue/next	2	76.0	370.61133858267715	18		Friday.
+kpi	base	pipeline/label	1	500.0	174.61133858267718	18		Qualified pipeline
+kpi	base	pipeline/value	1	500.0	237.41409448818897	40		$28.7M
+kpi	base	pipeline/open	1	524.0	283.36133858267715	18	500.0	A regional bank moved its security review to
+kpi	base	pipeline/open	2	524.0	307.11133858267715	18		January.
+kpi	base	pipeline/next	1	524.0	346.86133858267715	18	500.0	Schedule the technical review with the Denver
+kpi	base	pipeline/next	2	524.0	370.61133858267715	18		team this week.
+kpi	commit	sales/title	1	52.0	72.53125984251969	32		December sales review
+kpi	commit	sales/summary	1	52.0	126.20708661417324	20		Two early renewals pushed the West above plan. The extra support revenue is booked, but the
+kpi	commit	sales/summary	2	52.0	152.70708661417322	20		January pipeline still depends on the bank review. Keep that deal out of the December forecast.
+kpi	commit	revenue/label	1	52.0	201.11133858267718	18		Closed revenue
+kpi	commit	revenue/value	1	52.0	263.914094488189	40		$12.9M
+kpi	commit	revenue/won	1	76.0	309.86133858267715	18	52.0	Two hospital groups renewed a year early and
+kpi	commit	revenue/won	2	76.0	333.61133858267715	18		added support coverage.
+kpi	commit	revenue/next	1	76.0	373.36133858267715	18	52.0	Confirm the final seat count with Finance before
+kpi	commit	revenue/next	2	76.0	397.11133858267715	18		Friday.
+kpi	commit	pipeline/label	1	500.0	201.11133858267718	18		Qualified pipeline
+kpi	commit	pipeline/value	1	500.0	263.914094488189	40		$28.7M
+kpi	commit	pipeline/open	1	524.0	309.86133858267715	18	500.0	A regional bank moved its security review to
+kpi	commit	pipeline/open	2	524.0	333.61133858267715	18		January.
+kpi	commit	pipeline/next	1	524.0	373.36133858267715	18	500.0	Schedule the technical review with the Denver
+kpi	commit	pipeline/next	2	524.0	397.11133858267715	18		team this week.
+columns	base	launch/title	1	52.0	72.53125984251969	32		Which markets should launch first?
+columns	base	pilot/heading	1	52.0	130.3985039370079	24		Regional pilot
+columns	base	pilot/summary	1	52.0	172.9092125984252	19		Open in Austin and learn from the first ten stores
+columns	base	pilot/summary	2	52.0	198.1592125984252	19		before adding a second city.
+columns	base	pilot/first	1	76.0	238.36133858267718	18	52.0	Train the store leads in person.
+columns	base	pilot/second	1	76.0	278.11133858267715	18	52.0	Review returns with store managers after the
+columns	base	pilot/second	2	76.0	301.86133858267715	18		first weekend.
+columns	base	national/heading	1	500.0	130.3985039370079	24		National rollout
+columns	base	national/summary	1	500.0	172.9092125984252	19		Ship to all stores together and align shelf space
+columns	base	national/summary	2	500.0	198.1592125984252	19		with the spring promotion.
+columns	base	national/first	1	524.0	238.36133858267718	18	500.0	Reserve freight capacity for the full network by
+columns	base	national/first	2	524.0	262.11133858267715	18		Friday.
+columns	base	national/second	1	524.0	301.86133858267715	18	500.0	Prepare a remote training session for each time
+columns	base	national/second	2	524.0	325.61133858267715	18		zone.
+columns	commit	launch/title	1	52.0	72.53125984251969	32		Which markets should launch first?
+columns	commit	pilot/heading	1	52.0	130.3985039370079	24		Regional pilot
+columns	commit	pilot/summary	1	52.0	172.9092125984252	19		Open in Austin and learn from the first ten stores
+columns	commit	pilot/summary	2	52.0	198.1592125984252	19		before adding a second city.
+columns	commit	pilot/first	1	76.0	238.36133858267718	18	52.0	Train each store lead in person, then pair them
+columns	commit	pilot/first	2	76.0	262.11133858267715	18		with a field specialist for the first two weekends
+columns	commit	pilot/first	3	76.0	285.86133858267715	18		so new staff can practice handling returns.
+columns	commit	pilot/second	1	76.0	325.61133858267715	18	52.0	Review returns with store managers after the
+columns	commit	pilot/second	2	76.0	349.36133858267715	18		first weekend.
+columns	commit	national/heading	1	500.0	130.3985039370079	24		National rollout
+columns	commit	national/summary	1	500.0	172.9092125984252	19		Ship to all stores together and align shelf space
+columns	commit	national/summary	2	500.0	198.1592125984252	19		with the spring promotion.
+columns	commit	national/first	1	524.0	238.36133858267718	18	500.0	Reserve freight capacity for the full network by
+columns	commit	national/first	2	524.0	262.11133858267715	18		Friday.
+columns	commit	national/second	1	524.0	301.86133858267715	18	500.0	Prepare a remote training session for each time
+columns	commit	national/second	2	524.0	325.61133858267715	18		zone.

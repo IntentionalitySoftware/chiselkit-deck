@@ -1,0 +1,10 @@
+{
+  "state": {
+    "review/title":"Weekly sales review",
+    "review/revenue":"$12.4M in revenue",
+    "review/pipeline":"$28.7M in pipeline"
+  },
+  "edits":[{"key":"review/title","text":"Weekly sales review: West region"}],
+  "reject":[{"key":"review/title","text":"Weekly sales review: West region renewal performance and enterprise pipeline by account owner through the end of the fourth quarter"}],
+  "inputs":{"clockMs":1797379200000,"seed":"sales-50","timeZone":"UTC"}
+}
