@@ -1,0 +1,36 @@
+{
+  "profile": "report-1",
+  "slides": [
+    {
+      "id": "sales",
+      "layout": "kpi",
+      "text": {
+        "sales/title": "Weekly sales: December 14–18",
+        "sales/summary": "Bookings are on pace, and one large renewal is still open.",
+        "revenue/label": "Closed this quarter",
+        "revenue/value": "$8.6M",
+        "revenue/won": "Lakeview Clinics signed a two-year renewal on Thursday.",
+        "revenue/next": "Send Finance the signed order forms by Monday.",
+        "pipeline/label": "Open pipeline",
+        "pipeline/value": "$21.3M",
+        "pipeline/open": "Harbor Freightways asked for a longer pilot before they commit.",
+        "pipeline/next": "Book a pricing call with their operations lead."
+      }
+    },
+    {
+      "id": "onboarding",
+      "layout": "columns",
+      "text": {
+        "launch/title": "How should we onboard Lakeview?",
+        "pilot/heading": "One clinic first",
+        "pilot/summary": "Start with the Oak Street clinic and fix what breaks before the other six join.",
+        "pilot/first": "Move the Oak Street schedule over a weekend.",
+        "pilot/second": "Hold a short daily check-in for two weeks.",
+        "national/heading": "All seven together",
+        "national/summary": "Switch every clinic on the same day and retire the old system at once.",
+        "national/first": "Train 140 front desk staff before the switch.",
+        "national/second": "Keep four engineers on call through the first week."
+      }
+    }
+  ]
+}

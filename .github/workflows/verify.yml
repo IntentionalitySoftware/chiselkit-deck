@@ -1,0 +1,48 @@
+name: Verify
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install 1.100.1 --profile minimal --component rustfmt,clippy && rustup default 1.100.1
+      - name: Recorded Phase 1 and Phase 2 evidence
+        run: |
+          (cd phase1-layout-replay && sha256sum -c locked.sha256 && python3 check.py | cmp evidence.json -)
+          cd phase2-export-verification
+          sha256sum -c locked.sha256
+          mkdir -p tmp
+          python3 -B seed.py > tmp/scene.rs
+          TMPDIR="$PWD/tmp" rustc --edition=2024 export.rs -o tmp/export
+          tmp/export out
+          sha256sum -c writer.sha256
+          sha256sum -c captured.sha256
+          python3 -B package_check.py | cmp package.json -
+      - name: Build and test deck
+        working-directory: deck
+        run: |
+          cargo fmt --check
+          cargo clippy --release --locked --all-targets -- -D warnings
+          cargo test --release --locked
+          cargo build --release --locked
+      - name: Independent output check
+        working-directory: deck
+        run: |
+          python3 -m venv target/py
+          target/py/bin/pip install -r ../phase2-export-verification/tools/requirements.txt
+          target/py/bin/python -B verify/check.py target/release/deck

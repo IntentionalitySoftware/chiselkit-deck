@@ -11,9 +11,11 @@ The MIT license in `LICENSE` covers the original code and documentation in this 
 
 The captured PDFs `phase2-export-verification/out/*-impress.pdf` were produced by LibreOffice and contain an embedded subset of the same font under the same license. Phase 0's `prepare.py` downloads the same font and license at the pinned revision instead of copying them.
 
+`deck` builds the Phase 1 copy into its program and embeds it, unmodified, in every PDF it writes. Anyone distributing the program must include `phase1-layout-replay/FONT-LICENSE`.
+
 ## Retrieved at build or test time, not redistributed
 
-Rust crates are fetched from crates.io at the exact versions and checksums in each `Cargo.lock`. Declared licenses, repositories and notice-file hashes are recorded in `phase0-title-probe/licenses.json` and `phase1-layout-replay/inventory.json`; `phase0-title-probe/screen.md` summarizes the Phase 0 screen. Direct dependencies offer MIT (rpptx and sibling OOXML crates, Taffy, Rustybuzz, ttf-parser, serde_json, sha2). Some transitive dependencies use other permissive terms (Zlib, BSD-2-Clause, BSD-3-Clause, Unicode-3.0); anyone distributing binaries built from this code must collect those notices.
+Rust crates are fetched from crates.io at the exact versions and checksums in each `Cargo.lock`. Declared licenses, repositories and notice-file hashes are recorded in `phase0-title-probe/licenses.json` and `phase1-layout-replay/inventory.json`. `deck/Cargo.lock` adds `serde` and its derive macro and uses no Taffy; every crate in it is offered under MIT or Apache-2.0, with additional Unicode-3.0 terms for the data in `unicode-ident` and `unicode-properties`; `phase0-title-probe/screen.md` summarizes the Phase 0 screen. Direct dependencies offer MIT (rpptx and sibling OOXML crates, Taffy, Rustybuzz, ttf-parser, serde_json, sha2). Some transitive dependencies use other permissive terms (Zlib, BSD-2-Clause, BSD-3-Clause, Unicode-3.0); anyone distributing binaries built from this code must collect those notices.
 
 Phase 0's `prepare.py` generates a local, trimmed copy of `oxml-layout` 0.16.0 (MIT, © 2025 tensorbee, with its upstream license) that omits bundled fonts and hyphenation data. That copy is not committed.
 
