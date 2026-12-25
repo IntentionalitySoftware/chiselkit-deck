@@ -1,0 +1,12 @@
+{
+  "edits": [
+    { "slide": "sales", "key": "sales/title", "text": "Weekly sales: December 21–25" },
+    { "slide": "sales", "key": "sales/summary", "text": "Harbor Freightways signed on Tuesday, which puts the quarter 4% ahead of plan. Two smaller deals slipped to January, so expect a slower start to the new year." },
+    { "slide": "sales", "key": "revenue/value", "text": "$9.4M" },
+    { "slide": "sales", "key": "revenue/won", "text": "Harbor Freightways skipped the longer pilot and bought 320 seats." },
+    { "slide": "sales", "key": "pipeline/value", "text": "$19.8M" },
+    { "slide": "sales", "key": "pipeline/open", "text": "Juniper Foods and Quill & Co. moved their final reviews to January 11." },
+    { "slide": "sales", "key": "pipeline/next", "text": "Confirm both review dates before the holiday break." },
+    { "slide": "onboarding", "key": "pilot/first", "text": "Move the Oak Street schedule over a weekend, then run both systems side by side for five days so the front desk can check every appointment." }
+  ]
+}
